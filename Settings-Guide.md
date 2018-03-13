@@ -3,11 +3,6 @@ This page details some basic settings.
 ## Reset Tokens
 Type `> Sync: Reset Extension Settings` in the command palette. This will reset all the tokens to default, so you can change an incorrectly typed personal access token.
 
-## Anonymous Gist
-Anonymous Gist is turned **off** by default. Github makes it possible to create anonymous gists without an account, however, they cannot be edited once created. This means that you cannot upload and sync any changes, however, you are able to access other's gists without signing in.
-
-To enable this, enable `"sync.anonymousGist": "true"` in `settings.json`.
-
 ## Automatic Download
 Automatic Download is turned **off** by default. Enabling automatic download will download the settings upon Visual Studio Code start. It requires the downloading + uploading to be set up correctly. 
 

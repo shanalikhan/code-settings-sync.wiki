@@ -7,6 +7,8 @@ npm install
 code .
 ```
 
+### Get Assistance 
+
 Thanks for contributing to Settings Sync! We're quite open to new feature requests, or any work you want to do.
 
 We tend to hang out in the #contributors channel on our public Slack:

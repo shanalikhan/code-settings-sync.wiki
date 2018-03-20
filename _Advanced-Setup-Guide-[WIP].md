@@ -1,8 +1,13 @@
+# TODO
+- [ ] Grammar Check
+- [ ] Gist settings && global settings follow style of second gist settings
+- [ ] Readability Check
+
 # Customisable Sync
-Extension will create the syncLocalSettings.json insider User folder upon code start and connect with it.
+Extension will create the `syncLocalSettings.json` insider User folder upon code start and connect with it.
 
 The JSON File will contain :
-
+```json
 {
     "ignoreUploadFiles": [
         "projects.json",
@@ -18,49 +23,50 @@ The JSON File will contain :
             
     }
 }
-ignoreUploadFiles
+```
+### ignoreUploadFiles
 All the files inside this key will stop extension to upload the files. You need to only write the file name of file. Any file found with this name inside User folder or subfolders won’t be uploaded.
 
-Like in the above example, the projects.json and projects_cache_git.json will not be uploaded to Github Gist.
+Like in the above example, the `projects.json` and `projects_cache_git.json` will not be uploaded to Github Gist.
 
-ignoreUploadFolders
+#### ignoreUploadFolders
 All the folder names defined in it will not be uploaded in Gist, Folder can be child of User folder or child of any subfolder.
 
 Like in the above example, workspaceStorage folder files will not be uploaded to Github Gist.
 
-replaceCodeSettings
+### replaceCodeSettings
+```json
 {
-        "http.proxy" :"",
-        "files.autoSave" :"off"
-            
+    "http.proxy" :"",
+    "files.autoSave" :"off"
 }
-It will be used to replace the keys of settings.json with the text in the value after downloading the Gist.
+```
+It will be used to replace the keys of `settings.json` with the text in the value after downloading the Gist.
 
 For example, For users who are using proxy in one computer and dont want to set proxy in second one after downloading or need to change the value for proxy. They need to add value as above
 
-After downloading the settings, extension will check if the value is defined, it will replace the the http.proxy value to defined value in settings.json after downloading.
+After downloading the settings, extension will check if the value is defined, it will replace the the `http.proxy` value to defined value in `settings.json` after downloading.
 
 If the value is not defined as some user dont want to use proxy in Home computer but they have proxy in office computer and they upload from office and it will have proxy in GIST to remove it from Home computer to make it work, the value need to set as empty so extension will delete the http.proxy from the Home computer.
 
 # Settings Sync Configurations
 
-If the extension is not setup then dont edit this file and read the Read me
-
-In this page i’will be providing details of all the Settings Sync configurations.
+In this page I will be providing details of all the Settings Sync configurations.
 
 There are two type of configurations for Settings Sync in terms of their scope.
 
-Gist Setting
-Global Settings
+- Gist Setting
+- Global Settings
+
 Setting Sync Global Settings are the setting which apply on all the Visual Studio Code environment while scope of Gist Settings are only limited to Visual Studio current environment.
 
-For Example : Github Token is a part of Global Settings of two reasons, first its sensitive information for the user that we cannot allow to upload the github token alongwith code settings in Gist. Second its applicable with all Gist, its required to download any Gist.
+For Example: Github Token is a part of Global Settings of two reasons, first its sensitive information for the user that we cannot allow to upload the github token alongwith code settings in Gist. Second its applicable with all Gist, its required to download any Gist.
 
-Gist Settings
+## Gist Settings
 
-Gist Settings are stored in Visual Studio code settings.json with the sync prefixe and may vary with different Gists ( Visual Studio Environemnts) and will be replaced by the new downloaded Settings.
-
-{
+Gist Settings are stored in Visual Studio code `settings.json` with the **sync** prefix and may vary with different Gists ( Visual Studio Environments) and will be replaced by the new downloaded Settings.
+```json
+    {
     "sync.gist": "",
     "sync.lastUpload": "2018-03-04T14:21:39.841Z",
     "sync.autoDownload": false,
@@ -74,22 +80,29 @@ Gist Settings are stored in Visual Studio code settings.json with the sync prefi
     "sync.removeExtensions": true,
     "sync.syncExtensions": true
 }
+```
+- **gist**
+    - Github GIST id. Not set by user. Generated on code upload.
+- **autoDownload** 
+    - Default: `False`
+    - Function: If set to `True` will download settings automatically when VSCode is started.
+- **autoUpload** : false by default. It will start download process automatically when Visual Studio Loads when set to true , false will not allow extension to auto download the settings upon startup.
+- **quietSync** : false by default. It will show the summary page when download or upload process completes displaying the files changed and extensions added or removed. Setting false will allow quiet process in the background and only notify via editor statusbar.
+- **forceDownload** : false by default. If you set it to true it will overwrite the existing settings everytime the download process initiated either manually or on start.
+- **syncExtensions** : true by default. It allows Settings Sync to sync your extensions list in gist so when you download it will automatically install the extensions list in code.
+- **removeExtensions** : true by default. When syncExtensions is true and extensions list are downloaded. It allows Setting Sync to remove those extensions which are not a part of downloaded list of extensions. If you want to sync with new extensions and dont want to remove extra extensions keep this config to false Settings sync will not delete extensions.
+- **host** and **pathPrefix** : <empty> by default. It allows Settings Sync to support GitHub Enterprise and perform actions on Company’s GitHub Enterprise.
+- **askGistName** : false by default. When set to true allows user to set Gist name while creating new one. Very helpful when you have multiple environments ( e.g Home Settings, Work Settings ) you can name those gist and download them by identifying.
+- **lastDownload** and **lastUpload** is just to keep record of download and upload status. You can set it to empty to hit manual download process.
 
-gist : Github Gist ID
-autoDownload : false by default. If you set it to true it will download the settings automatically when code is started.
-autoUpload : false by default. It will start download process automatically when Visual Studio Loads when set to true , false will not allow extension to auto download the settings upon startup.
-quietSync : false by default. It will show the summary page when download or upload process completes displaying the files changed and extensions added or removed. Setting false will allow quiet process in the background and only notify via editor statusbar.
-forceDownload : false by default. If you set it to true it will overwrite the existing settings everytime the download process initiated either manually or on start.
-syncExtensions : true by default. It allows Settings Sync to sync your extensions list in gist so when you download it will automatically install the extensions list in code.
-removeExtensions : true by default. When syncExtensions is true and extensions list are downloaded. It allows Setting Sync to remove those extensions which are not a part of downloaded list of extensions. If you want to sync with new extensions and dont want to remove extra extensions keep this config to false Settings sync will not delete extensions.
-host and pathPrefix : <empty> by default. It allows Settings Sync to support GitHub Enterprise and perform actions on Company’s GitHub Enterprise.
-askGistName : false by default. When set to true allows user to set Gist name while creating new one. Very helpful when you have multiple environments ( e.g Home Settings, Work Settings ) you can name those gist and download them by identifying.
-lastDownload and lastUpload is just to keep record of download and upload status. You can set it to empty to hit manual download process.
+## Global Settings
 
-Global Settings
-
-Global Settings are stored in the same User folder with the file name syncLocalSettings.json. On Windows, this is %APPDATA%\Code\User\syncLocalSettings.json. On Mac its $HOME/Library/Application Support/Code/User/syncLocalSettings.json while on Linux its, ~/.config/Code/User/syncLocalSettings.json.
-
+Global Settings are stored in the same User folder with the file name `syncLocalSettings.json`. 
+The locations are:
+- Windows: `%APPDATA%\Code\User\syncLocalSettings.json`
+- Mac: `$HOME/Library/Application Support/Code/User/syncLocalSettings.json`
+- Linux: `~/.config/Code/User/syncLocalSettings.json`
+```json
 {
     "ignoreUploadFiles": [
         "projects.json",
@@ -115,6 +128,7 @@ Global Settings are stored in the same User folder with the file name syncLocalS
         "code-snippets"
     ]
 }
+```
 ignoreUploadFiles : All the files inside this key will stop extension to upload the files. You need to only write the file name of file. Any file found with this name inside User folder or subfolders won’t be uploaded.
 
 Like in the above example, the projects.json and projects_cache_git.json will not be uploaded to Github Gist.
@@ -131,14 +145,16 @@ supportedFileExtensions : It allows Settings Sync to upload only the files in gi
 
 downloadPublicGist : If you are looking forward to make Setting Sync only download mode. For example, team member looking forward to the team environment. Set it to true and Settings Sync will only download the Gist and will never ask for token in order to download.
 
+```json
 replaceCodeSettings :
 
 {
-        "http.proxy" :"",
-        "files.autoSave" :"off"
+    "http.proxy" :"",
+    "files.autoSave" :"off"
             
 }
-It will be used to replace the keys of settings.json with the text in the value after downloading the Gist.
+```
+It will be used to replace the keys of `settings.json` with the text in the value after downloading the Gist.
 
 For example, For users who are using proxy in one computer and dont want to set proxy in second one after downloading or need to change the value for proxy. They need to add value as above
 

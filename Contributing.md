@@ -25,4 +25,4 @@ https://github.com/shanalikhan/code-settings-sync/labels/good%20first%20issue
 
 https://github.com/shanalikhan/code-settings-sync/labels/PR-Welcome
 
-I'm the only one managing this extension. Looking forward to make this extension best!
+I'm the only one managing this extension. Looking forward to make this extension better!

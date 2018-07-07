@@ -10,7 +10,7 @@ Now support `English (package.nls.json)` and `Chinese (package.nls.zh-cn.json)`
 
 1.  Find your language name in [here](https://code.visualstudio.com/docs/getstarted/locales#_available-locales). e.g `Japanese` > `ja`, `Korean` > `ko`
 
-2.  Copy `package.nls.json` and rename with `package.nls.<your-language>.json`. e.g `package.nls.zh-cn.json`
+2.  Copy `package.nls.json` and rename to `package.nls.<your-language>.json`.
 
 3.  Update value of the map in your new file
 

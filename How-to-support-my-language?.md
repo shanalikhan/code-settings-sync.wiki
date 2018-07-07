@@ -16,7 +16,7 @@ Now support `English (package.nls.json)` and `Chinese (package.nls.zh-cn.json)`
 
 4.  Restart extension and check if it is working properly
 
-5.  Check if you follow The basic principle
+5.  Check if you follow the basic principle
 
 6.  Thanks to your contribution
 

@@ -5,7 +5,8 @@
 [![Version](https://vsmarketplacebadge.apphb.com/version/Shan.code-settings-sync.svg)](https://marketplace.visualstudio.com/items?itemName=Shan.code-settings-sync) [![Travis](https://img.shields.io/travis/rust-lang/rust.svg)](https://marketplace.visualstudio.com/items?itemName=Shan.code-settings-sync) [![Join Chat](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/code-settings-sync)
 
 Welcome to the wiki for the `Setting Sync` extension.
-Public Edit is enabled, you can always improve documentation where required. Feel Free to improve!
+
+**Public Edit is enabled**, you can always improve documentation where required. Feel Free to improve!
 
 
 ## Key Features:

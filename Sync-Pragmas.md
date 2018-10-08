@@ -1,4 +1,4 @@
-> Supported since v3.2
+> Since v3.2
 
 VS Code Settings Sync supports per-os and per-host inline settings. Keywords: **"@sync", "@sync-ignore", "os", "host", "env"**.
 

@@ -11,24 +11,24 @@ Usage:
   // @sync host=Laptop
   "window.zoomLevel": 1
 ```
-## Per OS 
-Suported OS values: `linux`, `windows`, `mac`. Usage:
+## Per OS settings
+> Suported OS values: `linux`, `windows`, `mac`. Usage:
 ```  
   // @sync os=linux
   "window.zoomLevel": 1
 ```
 ## ENV variables
-Settings will apply if the env variable exists in `process.env`. Usage:
+Settings will apply if the env variable is defined in `process.env`. See more at [node process](https://nodejs.org/api/process.html#process_process_env). Usage:
 ```  
   // @sync env=ENV_VAR
   "window.zoomLevel": 1
 ```
 
-## Ignore settings upload
-You can disable upload of specific settings. Usage:
+## Ignore settings
+You can disable upload/download of specific settings using **@sync-ignore**:
 ```
   // @sync-ignore
-  "window.zoomLevel": 1 // this won't be uploaded neither downloaded
+  "window.zoomLevel": 1 
 ```
 
 Examples:
@@ -50,4 +50,4 @@ Examples:
 ```
 
 ## How it works?
-Before uploading your **settings.json** all the settings with inline pragmas are uncommented. When your settings are download they will be processed and all the settings that don't match with your machine (OS, hostName or ENV variables) will be commented.
+Before uploading your **settings.json** all the settings with inline pragmas are uncommented. Then, when your settings are synchronized, all the settings values with pragmas that don't match with your machine (OS, hostName or ENV variables) will be commented. Therefore VS Code won't apply them.

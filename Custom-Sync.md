@@ -6,7 +6,7 @@ Those files can be installed in VS Code and can be uploaded to gist through this
 
 ## Add Custom Sync File path
 1. Type <kbd>>Sync : Advanced Options</kbd> > <kbd>>Sync : Add Custom Sync File path</kbd> into the command palette.  
-1. Type custom sync file absolute path. ex. <kbd>/Users/tkrtmy/.eslint</kbd>  
+1. Type custom sync file absolute path. ex. <kbd>/Users/tkrtmy/.eslintrc</kbd>  
 
 The Custom Sync File path will be saved to <kbd>syncLocalSettings.json</kbd>.
 

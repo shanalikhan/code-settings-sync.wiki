@@ -34,4 +34,4 @@ All extensions, and everything inside User Folder, including:
 - Download Key : <kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>D</kbd>
 
 ## Documentation
-View the [wiki](./wiki/).
+View the [wiki](../wiki/).

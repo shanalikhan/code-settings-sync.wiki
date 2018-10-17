@@ -18,7 +18,7 @@ Usage:
   "window.zoomLevel": 1
 ```
 ## ENV variables
-Settings will apply if the env variable is defined in `process.env`. See more at [node process](https://nodejs.org/api/process.html#process_process_env). Usage:
+Settings will apply if the env variable is defined in `process.env`. See more at [node process](https://nodejs.org/api/process.html#process_process_env). For instance, you could call a VS Code with an environment variable `WORK_ENV=1 code`. Usage:
 ```  
   // @sync env=ENV_VAR
   "window.zoomLevel": 1

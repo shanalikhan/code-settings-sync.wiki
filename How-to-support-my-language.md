@@ -2,7 +2,22 @@
 
 All language file place at extension root path and name with `package.nls.<language>.json`
 
-Now support `English (package.nls.json)` and `Chinese (package.nls.zh-cn.json)`
+Currently supported languages: 
+
+- [x] English
+- [x] Simplified Chinese
+- [ ] Traditional Chinese
+- [ ] French
+- [x] German
+- [ ] Italian
+- [ ] Spanish
+- [x] Japanese
+- [ ] Korean
+- [ ] Russian
+- [ ] Bulgarian
+- [ ] Hungarian
+- [ ] Portuguese (Brazil)
+- [ ] Turkish
 
 `package.nls.json` is the default language file if do not match your language.
 
@@ -20,7 +35,7 @@ Now support `English (package.nls.json)` and `Chinese (package.nls.zh-cn.json)`
 
 5. Follow the Localization Check List
 
-6. Open Pull Request and let me know. I will release new version with your language support.
+6. Open Pull Request and let me know. I will release a new version with your language support.
 
 ### Localization Check List
 

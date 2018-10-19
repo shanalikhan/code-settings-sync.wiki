@@ -12,7 +12,8 @@ The Custom Sync File path will be saved to <kbd>syncLocalSettings.json</kbd>.
 
 ![add-custom-sync-file-path](https://user-images.githubusercontent.com/4525749/46744719-abb35080-cce6-11e8-8761-ee7245776656.gif)
 
-After registration, custom files are synced gist when execute <kbd>>Sync: Update / Upload Settings</kbd> and <kbd>> Sync: Download Settings</kbd>.
+After registration, custom files are synced gist when execute <kbd>>Sync: Update / Upload Settings</kbd> and <kbd>> Sync: Download Settings</kbd>.  
+> If you'd like to download & sync custom file in also other machine, you should decide custom file location on each machine and specify absolute path put on this option.
 
 ## Import Custom Sync File to workspace
 1. Type <kbd>>Sync : Advanced Options</kbd> > <kbd>>Sync : Import Custom Sync File to workspace</kbd>  

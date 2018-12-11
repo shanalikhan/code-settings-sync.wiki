@@ -61,3 +61,7 @@ The appropriate folder locations are:
 - Windows: `%APPDATA%\Code\User\syncLocalSettings.json`
 - Mac: `$HOME/Library/Application Support/Code/User/syncLocalSettings.json`
 - Linux: `~/.config/Code/User/settings.json`
+
+## Troubleshooting
+
+For more info on troubleshooting setup issues, see the [Troubleshooting Wikipage](https://github.com/shanalikhan/code-settings-sync/wiki/Troubleshooting#invalid-gist-id-or-invalid--expired-github-token)

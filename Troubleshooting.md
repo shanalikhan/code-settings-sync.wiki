@@ -13,3 +13,15 @@ If for some reason you get one of these errors, try the following:
 1. manually upload settings with either `shift + alt + u` or `>Sync : Update/Upload Settings`
 
 You may need to reset the extension settings with `>Sync : Reset Extension Settings` before following these steps.
+
+### Extensions not installed/removed - OSS
+
+#### Option 1
+
+Variants of VS Code like OSS are sometimes installed in different paths than the extension expects.
+If you get a `Unable to find cli path.` error - try setting the `codeCliPath` in the `Advanced Options -> Edit Extension Local Settings` to where the VS Code cli is on your system.
+
+it most likely resides in a `bin` folder which is next to the VS Code GUI executable.
+
+#### Option 2
+Set `useCliBaseInstallation` to `false` in `Advanced Options -> Edit Extension Local Settings`

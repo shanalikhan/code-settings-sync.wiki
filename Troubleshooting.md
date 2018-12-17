@@ -24,4 +24,8 @@ If you get a `Unable to find cli path.` error - try setting the `codeCliPath` in
 it most likely resides in a `bin` folder which is next to the VS Code GUI executable.
 
 #### Option 2
+
+Create symlink between the expected cli path (shown in the error message) and the real cli path.
+
+#### Option 3
 Set `useCliBaseInstallation` to `false` in `Advanced Options -> Edit Extension Local Settings`

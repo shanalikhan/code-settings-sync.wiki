@@ -11,7 +11,7 @@ Welcome to the wiki for the `Setting Sync` extension.
 
 ## Key Features:
 
-- Uses Github's Gist system to sync (more to come!).
+- Uses GitHub's Gist system to sync (more to come!).
 - Anonymous Gist - no user account token is required.
 - One click Upload/Download. Supports keyboard shortcuts.
 - A togglable summary page on affected settings and extensions.

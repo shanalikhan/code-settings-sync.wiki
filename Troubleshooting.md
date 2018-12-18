@@ -16,7 +16,7 @@ You may need to reset the extension settings with `>Sync : Reset Extension Setti
 
 ### Extensions not installed/removed - OSS
 
-#### Option 1
+#### Option 1 - PR Not merged yet
 
 Variants of VS Code like OSS are sometimes installed in different paths than the extension expects.
 If you get a `Unable to find cli path.` error - try setting the `codeCliPath` in the `Advanced Options -> Edit Extension Local Settings` to where the VS Code cli is on your system.
@@ -27,5 +27,5 @@ it most likely resides in a `bin` folder which is next to the VS Code GUI execut
 
 Create symlink between the expected cli path (shown in the error message) and the real cli path.
 
-#### Option 3
+#### Option 3 - PR Not merged yet
 Set `useCliBaseInstallation` to `false` in `Advanced Options -> Edit Extension Local Settings`

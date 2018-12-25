@@ -29,3 +29,16 @@ Create symlink between the expected cli path (shown in the error message) and th
 
 #### Option 3 - PR Not merged yet
 Set `useCliBaseInstallation` to `false` in `Advanced Options -> Edit Extension Local Settings`
+
+### How to revert to an earlier Gist
+1. Goto `Revision` on Github
+2. Find file and its relevant version.  Goto `Raw`.
+3. Copy contents and Goto your Gist's main screen.
+4. Click `Edit` at top right.
+5. Find the file to change and paste contents.  Do not save changes yet!
+6. Find and edit cloudSettings.  Change minute or hour (i.e., add 1 to number)
+7. Save changes by clicking `Update gist`
+
+Now you should be able to sync the changes in VS Code by performing `Shift + Alt + D` to download.  Once settings are synced again to your earlier revision perform an `Upload`:
+
+`Shift + Alt + U`

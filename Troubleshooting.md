@@ -14,6 +14,9 @@ If for some reason you get one of these errors, try the following:
 
 You may need to reset the extension settings with `>Sync : Reset Extension Settings` before following these steps.
 
+People have solved by following steps @ [#321 - 1](https://github.com/shanalikhan/code-settings-sync/issues/321#issuecomment-410942060) , [#321 - 2](https://github.com/shanalikhan/code-settings-sync/issues/321#issuecomment-335312211) , [#321 - 3](https://github.com/shanalikhan/code-settings-sync/issues/321#issuecomment-323643298) , [#408](https://github.com/shanalikhan/code-settings-sync/issues/408)
+
+
 ### Extensions not installed/removed - OSS
 
 #### Option 1 - PR Not merged yet

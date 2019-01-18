@@ -12,7 +12,7 @@ If for some reason you get one of these errors, try the following:
 1. manually paste the Gist ID into VSCode settings `"sync.gist": "<GistID>"`
 1. manually upload settings with either `shift + alt + u` or `>Sync : Update/Upload Settings`
 
-You may need to reset the extension settings with `>Sync : Reset Extension Settings` before following these steps.
+You may need to reset the extension settings with `>Sync : Reset Extension Settings` before following these steps. (ie, hit cmd+p, then type what's instructed above into the dropdown which appears. You can confirm the reset has worked by re-opening the settings cmd+, search for "Sync" and you should see that "GitHub GIST ID for Settings Sync" edit box is cleared. You can re-populate with your new token and this should work) 
 
 People have solved by following steps @ [#321 - 1](https://github.com/shanalikhan/code-settings-sync/issues/321#issuecomment-410942060) , [#321 - 2](https://github.com/shanalikhan/code-settings-sync/issues/321#issuecomment-335312211) , [#321 - 3](https://github.com/shanalikhan/code-settings-sync/issues/321#issuecomment-323643298) , [#408](https://github.com/shanalikhan/code-settings-sync/issues/408)
 

@@ -1,5 +1,3 @@
-> This feature is provided since v3.2
-
 You want to sync additionally VS Code related files.  
 For example: linters configuration files like .eslintrc, .htmlhintrc etc.  
 Those files can be installed in VS Code and can be uploaded to gist through this extension.

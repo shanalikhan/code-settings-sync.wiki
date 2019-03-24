@@ -1,6 +1,4 @@
-> Since v3.2
-
-VS Code Settings Sync supports per-os and per-host inline settings. Keywords: **"@sync", "@sync-ignore", "os", "host", "env"**.
+Settings Sync supports per-os and per-host inline settings. Keywords: **"@sync", "@sync-ignore", "os", "host", "env"**.
 
 ## Per host settings
 Apply settings only if it matches with the hostName

@@ -7,6 +7,12 @@ npm install
 code .
 ```
 
+## Run Tests
+1. `cd path/to/code-settings-sync && npm install && code .`
+2. `Launch Extension` by pressing `F5`
+3. From Debugger menu, start `Launch Tests`
+
+
 ### Get Assistance 
 
 Thanks for contributing to Settings Sync! We're quite open to new feature requests, or any work you want to do.

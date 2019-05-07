@@ -126,4 +126,4 @@ Examples for `keybindings.json`:
 ```
 
 ## How it works?
-Before uploading your **settings.json or keybindings.json** all the settings with inline pragmas are uncommented. Then, when your settings are synchronized, all the settings values with pragmas that don't match with your machine (OS, hostName or ENV variables) will be commented. Therefore VS Code won't apply them.
+Before uploading your **settings.json or keybindings.json** all the settings with inline pragmas are uncommented. Then, when your settings or keybindings are synchronized, all the settings or keybindings values with pragmas that don't match with your machine (OS, hostName or ENV variables) will be commented. Therefore VS Code won't apply them.

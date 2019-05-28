@@ -1,129 +1,150 @@
-Settings Sync supports per-os and per-host inline settings and keybindings. Keywords: **"@sync", "@sync-ignore", "os", "host", "env"**.
+Settings Sync supports per-os and per-host inline settings and keybindings by using Sync Pragmas.
 
-## Per host settings or keybindings
-Apply settings or keybindings only if it matches with the hostName
-> **hostName** must be set in **syncLocalSettings.json**. More info [here](https://github.com/shanalikhan/code-settings-sync/wiki/Setup-Guide#user-folders)
+## Ignoring Certain Settings
 
-Usage for `settings.json`:
-```  
-  // @sync host=Laptop
-  "window.zoomLevel": 1
+You can ignore certain settings in `settings.json` or `keybindings.json` by using the `@sync-ignore` pragma.
+
 ```
-Usage for `keybindings.json`:
-```  
-  // @sync host=Laptop
+// settings.json
+
+{
+  // @sync-ignore
+  "window.zoomLevel": "1", /* won't upload to gist */
+}
+```
+
+```
+// keybindings.json
+
+[
+  // @sync-ignore
   {
-    "key": "alt+q",
+    "key": "alt+v",
     "command": "workbench.action.closeActiveEditor",
     "when": "editorTextFocus"
-  }
+  }, /* won't upload to gist */
+]
 ```
-## Per OS settings or keybindings
-> Suported OS values: `linux`, `windows`, `mac`.
 
-Usage for `settings.json`:
-```  
+## Keywords
+
+There are 3 different keywords that can be used with Sync Pragmas:
+* host
+* os
+* env
+
+### Per-Host
+
+After [configuring a hostname](#setup-hostname) for your computer, you can use the `host` keyword to only include certain parts of `settings.json` or `keybindings.json`.
+
+```
+// settings.json on "home" computer
+
+{
+  // @sync host=home
+  "window.zoomLevel": "1"
+}
+```
+
+### Per-OS
+
+The `os` keyword can also be used to only include certain parts of `settings.json` or `keybindings.json`.
+
+Currently, there are 3 operating systems supported:
+* windows
+* linux
+* mac
+
+```
+// settings.json on linux
+
+{
   // @sync os=linux
-  "window.zoomLevel": 1
+  "window.zoomLevel": "1"
+}
 ```
-Usage for `keybindings.json`:
-```  
-  // @sync os=linux
+
+### Per-Env
+
+Settings Sync can check for the existence of environmental variables using [`process.env`](https://nodejs.org/api/process.html#process_process_env) to only include certain parts of `settings.json` or `keybindings.json`.
+
+```
+// settings.json on a computer with the environmental variable "CODE_ZOOM_1" set
+
+{
+  // @sync env=CODE_ZOOM_1
+  "window.zoomLevel": "1"
+}
+```
+
+## Example Syntax
+
+### Settings (settings.json)
+
+```
+// settings.json on "home" computer running Linux
+
+{
+  // @sync host=home os=linux
+  "window.zoomLevel": "1",
+  // @sync host=work os=windows
+  // "window.zoomLevel": "0",
+}
+```
+
+```
+// settings.json on "work" computer running Windows
+
+{
+  // @sync host=home os=linux
+  // "window.zoomLevel": "1",
+  // @sync host=work os=windows
+  "window.zoomLevel": "0",
+}
+```
+
+### Keybindings (keybindings.json)
+
+> Note that keybindings will only be implemented as of v3.3.0.
+
+```
+// keybindings.json on "home" computer running macOS
+
+[
+  // @sync host=home os=mac
+  {
+    "key": "alt+v",
+    "command": "workbench.action.closeActiveEditor",
+    "when": "editorTextFocus"
+  },
+  // @sync host=work os=linux env=CODE_WORK
+  // {
+  //   "key": "alt+q",
+  //   "command": "workbench.action.closeActiveEditor",
+  //   "when": "editorTextFocus"
+  // }
+]
+```
+
+```
+// keybindings.json on "work" computer running Linux
+
+[
+  // @sync host=home os=mac
+  // {
+  //   "key": "alt+v",
+  //   "command": "workbench.action.closeActiveEditor",
+  //   "when": "editorTextFocus"
+  // },
+  // @sync host=work os=linux env=CODE_WORK
   {
     "key": "alt+q",
     "command": "workbench.action.closeActiveEditor",
     "when": "editorTextFocus"
   }
-```
-## ENV variables for settings or keybindings
-Settings or keybindings will apply if the env variable is defined in `process.env`. See more at [node process](https://nodejs.org/api/process.html#process_process_env). For instance, you could call a VS Code with an environment variable `WORK_ENV=1 code`.
-
-Usage for `settings.json`:
-```  
-  // @sync env=ENV_VAR
-  "window.zoomLevel": 1
-```
-Usage for `keybindings.json`:
-```  
-  // @sync env=ENV_VAR
-  {
-    "key": "alt+q",
-    "command": "workbench.action.closeActiveEditor",
-    "when": "editorTextFocus"
-  }
+]
 ```
 
-## Ignore settings or keybindings
-You can disable upload/download of specific settings or keybindings using **@sync-ignore**:
+## How It Works
 
-Usage for `settings.json`:
-```
-  // @sync-ignore
-  "window.zoomLevel": 1 
-```
-Usage for `keybindings.json`:
-```  
-  // @sync-ignore
-  {
-    "key": "alt+q",
-    "command": "workbench.action.closeActiveEditor",
-    "when": "editorTextFocus"
-  }
-```
-Examples for `settings.json`:
-```  
-  // @sync os=linux host=Laptop
-  "window.zoomLevel": 1,
-
-  // @sync host=PC
-  "window.zoomLevel": 2,
-
-  // @sync os=linux host=Laptop env=ENV_CUSTOM
-  "window.zoomLevel": 3,
-
-  // @sync os=linux env=WORK
-  "window.zoomLevel": 3,
-
-  // @sync-ignore
-  "editor.renderIndentGuides": false
-```
-Examples for `keybindings.json`:
-```  
-  // @sync os=linux host=Laptop
-  {
-    "key": "alt+1",
-    "command": "workbench.action.closeActiveEditor",
-    "when": "editorTextFocus"
-  }
-
-  // @sync host=PC
-  {
-    "key": "alt+2",
-    "command": "workbench.action.closeActiveEditor",
-    "when": "editorTextFocus"
-  }
-
-  // @sync os=linux host=Laptop env=ENV_CUSTOM
-  {
-    "key": "alt+3",
-    "command": "workbench.action.closeActiveEditor",
-    "when": "editorTextFocus"
-  }
-
-  // @sync os=linux env=WORK
-  {
-    "key": "alt+4",
-    "command": "workbench.action.closeActiveEditor",
-    "when": "editorTextFocus"
-  }
-
-  // @sync-ignore
-  {
-    "key": "alt+5",
-    "command": "workbench.action.closeActiveEditor",
-    "when": "editorTextFocus"
-  }
-```
-
-## How it works?
-Before uploading your **settings.json or keybindings.json** all the settings with inline pragmas are uncommented. Then, when your settings or keybindings are synchronized, all the settings or keybindings values with pragmas that don't match with your machine (OS, hostName or ENV variables) will be commented. Therefore VS Code won't apply them.
+Before uploading your settings from `settings.json` or `keybindings.json`, all settings with inline pragmas are uncommented. Then, when your settings or keybindings are synchronized, all the settings or keybindings values with pragmas that don't match with your machine (OS, hostName or ENV variables) will be commented. Therefore VS Code won't apply them.

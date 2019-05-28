@@ -145,6 +145,17 @@ Settings Sync can check for the existence of environmental variables using [`pro
 ]
 ```
 
+## Setup Hostname
+
+A hostname can be configured by editing `syncLocalSettings.json`. To open it, simply run `> Sync: Advanced Options => Edit Configuration` and change `hostName` from `null` to your desired hostname.
+
+```
+{
+  ... other settings
+  "hostName": "<YOUR HOSTNAME>",
+}
+```
+
 ## How It Works
 
 Before uploading your settings from `settings.json` or `keybindings.json`, all settings with inline pragmas are uncommented. Then, when your settings or keybindings are synchronized, all the settings or keybindings values with pragmas that don't match with your machine (OS, hostName or ENV variables) will be commented. Therefore VS Code won't apply them.

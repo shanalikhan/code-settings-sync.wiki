@@ -103,6 +103,23 @@ Settings Sync can check for the existence of environmental variables using [`pro
 }
 ```
 
+```
+// settings.json on "work-pc" running Linux
+
+{
+  // @sync os=linux host=work-pc
+  "python.autoComplete.extraPaths": [
+      "/blah/blah/python2.7/site-packages",
+      "/usr/lib/python2.7/site-packages",
+  ],
+  // @sync os=windows host=home-pc
+  // "python.autoComplete.extraPaths": [
+  //    "C:\\Program Files\\blah\\site-packages",
+  //],
+}
+
+```
+
 ### Keybindings (keybindings.json)
 
 > Note that keybindings will only be implemented as of v3.3.0.
@@ -150,6 +167,8 @@ Settings Sync can check for the existence of environmental variables using [`pro
 A hostname can be configured by editing `syncLocalSettings.json`. To open it, simply run `> Sync: Advanced Options => Edit Configuration` and change `hostName` from `null` to your desired hostname.
 
 ```
+// syncLocalSettings.json
+
 {
   ... other settings
   "hostName": "<YOUR HOSTNAME>",

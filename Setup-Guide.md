@@ -1,6 +1,11 @@
 This article details how to install and setup the settings sync extension.
 
 ## Installation
+
+### Note
+
+To eliminate any confusion, you should **not** use your **account token** in the settings. You will be prompted to enter your token when you use the service the first time. The only field to enter in the settings would be the **Gist ID** if you are using an existing Gist. Otherwise, use the shortcut to upload your settings and enter your token when prompted.
+
 ### Using VSCode
 
 To open the extensions manager type <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>X</kbd> or click

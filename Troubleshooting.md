@@ -1,7 +1,5 @@
-##  This page is for troubleshooting the Settings Sync.
+This pages contains the solutions to the common problems faced by the users. If you are facing other problem that is not listed in this page and solved it, feel free to write your steps to help other users or you can open an issue if you couldn't fix it.
 
-You can also add your problem and how you solved it. [ public edit is allowed ]
-Feel free to discuss the problems and their solutions
 
 ### Invalid Gist ID or Invalid / Expired GitHub Token
 

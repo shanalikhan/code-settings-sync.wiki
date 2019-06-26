@@ -32,6 +32,3 @@ All extensions, and everything inside User Folder, including:
 ## Shortcuts
 - Upload Key : <kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>U</kbd>
 - Download Key : <kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>D</kbd>
-
-## Documentation
-View the [wiki](../wiki/).

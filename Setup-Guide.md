@@ -1,72 +1,63 @@
-This article details how to install and setup the settings sync extension.
+This article details how to install and set up the settings sync extension.
+
+> For versions of this extension before v3.4.0, see [this guide](https://github.com/shanalikhan/code-settings-sync/wiki/Setup-Guide-%5Bpre-3.4.0%5D)
 
 ## Installation
 
-### Note
+There are 3 main ways to install the extension for use with VSCode. You may use whichever one you wish, but they are ordered from easiest to more advanced.
 
-To eliminate any confusion, you should **not** use your **account token** in the settings. You will be prompted to enter your token when you use the service the first time. The only field to enter in the settings would be the **Gist ID**, if you are using an existing Gist. Otherwise, use the shortcut to upload/download your data and enter your token when prompted.
+### Inside VSCode
 
-### Using VSCode
-
-To open the extensions manager type <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>X</kbd> or click
+To open the extensions manager, type `Ctrl` + `Shift` + `X` or click
 ![Icon](https://i.imgur.com/l2OzwS2.png) in the left panel.
 
-In the search bar, typing Settings Sync. Hit the green <kbd>Install</kbd> button, then, the blue <kbd>Reload</kbd> button.
+In the search bar, type `Settings Sync`. Hit the green `Install` button to install the extension.
 
-### Using VSCode Marketplace
+### Using the VSCode Marketplace
 
-Go to our marketplace page [here](https://marketplace.visualstudio.com/items?itemName=Shan.code-settings-sync). Tap the big blue install button. In the popup, tap <kbd>Open Visual Studio Code</kbd>. 
-
+Go to our marketplace page [here](https://marketplace.visualstudio.com/items?itemName=Shan.code-settings-sync). Tap the big blue install button. In the popup, tap `Open Visual Studio Code`. 
 
 ![Popup](https://i.imgur.com/xFDy68t.png)<br> 
-In the Visual Studio Code window that opens, tap <kbd>Install</kbd> in the popup at the top of the screen. Then, <kbd>Reload</kbd> the window again.
+In the Visual Studio Code window that opens, tap `Install` in the popup at the top of the screen. Then, `Reload` the window again.
 
 ### Using the Terminal or Command Line
 
-Open the terminal. In Linux, this is usually <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd>. Enter the command 
+Open the terminal and enter this command: 
 ```bash
 code --install-extension Shan.code-settings-sync
 ```
 
-## Set Up Guide
-### Creating Github Personal Access Token
-To upload and download any settings, it is required that you have this personal access token. **This is required for both uploading and downloading.** 
+## Setting It Up
 
-**Go to [Settings](https://github.com/settings) / [Developer settings](https://github.com/settings/tokens) / [Personal access tokens](https://github.com/settings/tokens) / [Generate New Token](https://github.com/settings/tokens/new)** This page will be automatically opened when you choose <kbd>Upload</kbd> or <kbd>Download</kbd> Settings for the first time.
+### Logging into GitHub
 
+When the extension is first installed, you will see a page prompting you to log in with GitHub.
 
-![Gif](https://media.giphy.com/media/3o6fJ5nwOumHHejc8U/giphy.gif)
-
-> Save the Token somewhere for future use. This is used to authenticate new Gists and downloading old Gists. Upon uploading, a Gist ID will be created, which is a **different** token.
+1. Press the button and log into your GitHub account if necessary.
+2. Once you have logged in, you will be redirected to a page saying `Success!`, which you can close.
+3. Go back to VSCode to complete the setup process.
+4. If you have uploaded your settings before, select the gist that you want to use.
+5. Click `Close Tab` if you are done, or click `Back` if you want to change your gist.
 
 ### Uploading Settings
-Press <kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>U</kbd> to start the upload sequence. Or, type <kbd>>Sync: Update / Upload Settings</kbd> into the command palette. This will open the GitHub create a new token page, where you can create the personal access token as detailed [here](#creating-github-personal-access-token).
 
-In the popup window, enter the Github Personal Access token, then hit <kbd>Enter</kbd>. The Gist ID will be generated automatically and saved to <kbd>settings.json</kbd>. The Github Personal Access token will be saved to <kbd>syncLocalSettings.json</kbd>, located in the [VSCode user folders](#user-folders).
-
-![Upload](https://media.giphy.com/media/xT9IglKxSqs2Wdwq2c/source.gif)
-
-You can validate that the Gist has been created successfully by navigating to:
->https://gist.github.com/{your_userName}/{gist_id}
+Press `Shift` + `Alt` + `U` or type `>Sync: Update / Upload Settings` into the command palette to start the upload process.
 
 ### Downloading Settings
-Press <kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>D</kbd> to start the download sequence, or type <kbd>> Sync: Download Settings</kbd> in the command palette. 
 
-**IMPORTANT:**
-If you have not uploaded your setup yet (see [here](#upload-settings), the first dialogue will be for the Github Personal Access Token, not the Gist ID. Enter the token, then proceed onwards.
+Press `Shift` + `Alt` + `D` or type `> Sync: Download Settings` in the command palette to start the download process. 
 
-Enter the Gist ID generated by another computer, which would be stored in that computer's <kbd>settings.json</kbd>.
+### User Folder
 
-![Download](https://media.giphy.com/media/xT9Iglsi3CS9noE8tW/source.gif)
+This extension will create a `syncLocalSettings.json` file inside the `User` folder of VSCode upon the first start. 
 
-### User Folders
-This extension will create the <kbd>syncLocalSettings.json</kbd> inside <kbd>User</kbd> folder upon code start. 
-
-The appropriate folder locations are:
+These are the default locations:
 - Windows: `%APPDATA%\Code\User\syncLocalSettings.json`
 - Mac: `$HOME/Library/Application Support/Code/User/syncLocalSettings.json`
-- Linux: `~/.config/Code/User/settings.json`
+- Linux: `~/.config/Code/User/syncLocalSettings.json`
+
+> Note that these may differ depending on the build of VSCode you're using.
 
 ## Troubleshooting
 
-For more info on troubleshooting setup issues, see the [Troubleshooting Wikipage](https://github.com/shanalikhan/code-settings-sync/wiki/Troubleshooting#invalid-gist-id-or-invalid--expired-github-token)
+For more info on troubleshooting issues, see the [Troubleshooting Guide](https://github.com/shanalikhan/code-settings-sync/wiki/Troubleshooting)

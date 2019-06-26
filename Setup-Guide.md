@@ -36,8 +36,7 @@ When the extension is first installed, you will see a page prompting you to log 
 1. Press the button and log into your GitHub account if necessary.
 2. Once you have logged in, you will be redirected to a page saying `Success!`, which you can close.
 3. Go back to VSCode to complete the setup process.
-4. If you have uploaded your settings before, select the gist that you want to use.
-5. Click `Close Tab` if you are done, or click `Back` if you want to change your gist.
+4. If you have uploaded your settings before, a tab will show up in VSCode where you can select the gist that you want to use. Click on the one you want to use, then click `Close Tab` if you are done or `Back` if you want to change your gist.
 
 ### Uploading Settings
 

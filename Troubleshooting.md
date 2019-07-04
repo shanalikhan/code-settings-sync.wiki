@@ -27,3 +27,19 @@ People have solved by following steps @ [#321 - 1](https://github.com/shanalikha
 Now you should be able to sync the changes in VS Code by performing `Shift + Alt + D` to download.  Once settings are synced again to your earlier revision perform an `Upload`:
 
 `Shift + Alt + U`
+
+### Fix: Sync: Internet not connected or unable to connect to GitHub. Exception logged in Console (Windows only)
+Cause seems to be that extensions in VS Code does not correctly use the OS' trusted certificate list. Even though the documentation states that Chromium, which VS Code is based on, should pick it up, this does not seem to include extensions. This problem is most apparent when you have certificates in connection that are not public, like web debugging tools (Fiddler) or an Enterprise proxy that does SSL decryption. Extensions in VS Code seem to work fine when only public SSL certs are used.
+
+A workaround on Windows is to use another VS Code extension; [win-ca](https://marketplace.visualstudio.com/items?itemName=ukoloff.win-ca).
+
+1. Disable code-settings-sync auto download if it is enabled
+2. Install win-ca extension
+3. Change win-ca setting to 'Append'.
+4. Restart VS Code
+5. Upload settings with code-settings-sync plugin to sync the win-ca extension and its settings to your GIST
+6. Re-enable Auto Download in code-settings-sync if you had it enabled before
+
+This also seems to solve a number of other VS Code Extension connection issues.
+
+NOTE: The only way to determine if SSL issues are the root of this issue is to enable Developer Tools (Help\Toggle Developer Tools) in VS Code. Then you will see the certificate errors. Even though code-settings-sync claims that there should be debugging output in the console, no output appears.

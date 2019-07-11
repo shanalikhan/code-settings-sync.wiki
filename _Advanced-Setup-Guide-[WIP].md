@@ -29,12 +29,14 @@ All the files inside this key will stop extension to upload the files. You need 
 
 Like in the above example, the `projects.json` and `projects_cache_git.json` will not be uploaded to Github Gist.
 
-#### ignoreUploadFolders
+### ignoreUploadFolders
 All the folder names defined in it will not be uploaded in Gist, Folder can be a child of User folder or child of any subfolder.
 
 Like in the above example, workspaceStorage folder files will not be uploaded to Github Gist.
 
 ### replaceCodeSettings
+_Deprecated in [v3.2.8](https://github.com/shanalikhan/code-settings-sync/blob/master/CHANGELOG.md#v328---april-042019), use [Sync Pragmas](https://github.com/shanalikhan/code-settings-sync/wiki/Sync-Pragmas) instead._
+
 ```json
 {
     "http.proxy" :"",

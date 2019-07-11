@@ -8,7 +8,7 @@
 
 The full setup guide can be found [here](../Setup-Guide).
 
-## Key Features
+## Features
 
 - Uses GitHub Gist to sync
 - Anonymous Gist - no user account token is required
@@ -18,6 +18,8 @@ The full setup guide can be found [here](../Setup-Guide).
 - Automatic Upload & Download
 - Public Gist support
 - GitHub Enterprise support
+- Custom Sync
+- Sync Pragmas
 
 ## What Is Synced
 

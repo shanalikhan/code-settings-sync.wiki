@@ -1,5 +1,5 @@
 [![Version](https://vsmarketplacebadge.apphb.com/version/Shan.code-settings-sync.svg)](https://marketplace.visualstudio.com/items?itemName=Shan.code-settings-sync)
-[![Travis](https://img.shields.io/travis/rust-lang/rust.svg)](https://marketplace.visualstudio.com/items?itemName=Shan.code-settings-sync)
+[![Build Status](https://travis-ci.org/shanalikhan/code-settings-sync.svg?branch=master)](https://travis-ci.org/shanalikhan/code-settings-sync)
 [![Join Chat](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/code-settings-sync)
 
 **Public Edit is enabled**, so feel free to improve the documentation where required.

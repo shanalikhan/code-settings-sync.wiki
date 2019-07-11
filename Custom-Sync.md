@@ -1,24 +1,17 @@
-You want to sync additionally VS Code related files.  
-For example: linters configuration files like .eslintrc, .htmlhintrc etc.  
-Those files can be installed in VS Code and can be uploaded to gist through this extension.
+## What is Custom Sync?
 
-## Add Custom Sync File path
-1. Type <kbd>>Sync : Advanced Options</kbd> > <kbd>>Sync : Add Custom Sync File path</kbd> into the command palette.  
-1. Type custom sync file absolute path. ex. <kbd>/Users/tkrtmy/.eslintrc</kbd>  
+Settings Sync can upload/download additional files that you want to use on multiple machines, like configuration files.
 
-The Custom Sync File path will be saved to <kbd>syncLocalSettings.json</kbd>.
+## Adding a Custom File
 
-![add-custom-sync-file-path](https://user-images.githubusercontent.com/4525749/46744719-abb35080-cce6-11e8-8761-ee7245776656.gif)
+1. Type `Sync: Advanced Options` > `Sync: Add Custom Sync File path` into the command palette
+2. Enter the absolute path to the file (i.e. `/home/user/.eslintrc`)
 
-After registration, custom files are synced gist when execute <kbd>>Sync: Update / Upload Settings</kbd> and <kbd>> Sync: Download Settings</kbd>.  
-> If you'd like to download & sync custom file in also other machine, you should decide custom file location on each machine and specify absolute path put on this option.
+After adding the file, custom files are synced when uploading/downloading your settings.
 
-## Import Custom Sync File to workspace
-1. Type <kbd>>Sync : Advanced Options</kbd> > <kbd>>Sync : Import Custom Sync File to workspace</kbd>  
-1. Select the file you want to download from gist to the root of the workspace you are working on.
+## Importing a Custom File
 
-![import-custom-file-to-workspace](https://user-images.githubusercontent.com/4525749/46745582-4bbda980-cce8-11e8-9957-21d4d102c9e9.gif)
+1. Type `Sync: Advanced Options` > `Sync: Import Custom Sync File to workspace` into the command palette
+2. Select the file you want to download
 
-## Upload/Download custom file with extensions and files inside User Folder.
-After Add Custom Sync File path procedure, You can upload to gist / can download files from gist to other machine.  
-At gist, custom file has prefix for identifying. (ex. .eslint => |customized_sync|.eslint)
+The selected file will be downloaded into the root of the current workspace.

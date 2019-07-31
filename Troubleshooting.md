@@ -43,3 +43,8 @@ A workaround on Windows is to use another VS Code extension; [win-ca](https://ma
 This also seems to solve a number of other VS Code Extension connection issues.
 
 NOTE: The only way to determine if SSL issues are the root of this issue is to enable Developer Tools (Help\Toggle Developer Tools) in VS Code. Then you will see the certificate errors. Even though code-settings-sync claims that there should be debugging output in the console, no output appears.
+
+
+### 'Login via Github' Not working in Windows.
+
+This may happen because of Windows UAC doesn't let non-administrator applications "talk" with another applications. Try opening vscode as administrator.

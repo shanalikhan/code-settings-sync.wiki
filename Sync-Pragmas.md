@@ -122,7 +122,7 @@ Settings Sync can check for the existence of environmental variables using [`pro
 
 ### Keybindings (keybindings.json)
 
-> Note that keybindings will only be implemented as of v3.3.0.
+
 
 ```
 // keybindings.json on "home" computer running macOS

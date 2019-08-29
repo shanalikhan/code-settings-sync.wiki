@@ -6,7 +6,7 @@
 
 ## Getting Started
 
-The full setup guide can be found [here](../Setup-Guide).
+The full setup guide can be found [here](https://github.com/shanalikhan/code-settings-sync/wiki/Setup-Guide).
 
 ## Features
 

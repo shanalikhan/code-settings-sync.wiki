@@ -6,7 +6,7 @@ Currently supported languages:
 
 - [x] English (en)
 - [x] Simplified Chinese (zh-CN)
-- [ ] Traditional Chinese (zh-TW)
+- [x] Traditional Chinese (zh-TW)
 - [x] French (fr)
 - [x] German (de)
 - [x] Italian (it)

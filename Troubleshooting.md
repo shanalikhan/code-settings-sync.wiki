@@ -48,3 +48,6 @@ NOTE: The only way to determine if SSL issues are the root of this issue is to e
 ### 'Login via Github' Not working in Windows.
 
 This may happen because of Windows UAC doesn't let non-administrator applications "talk" with another applications. Try opening vscode as administrator.
+
+Alternatively try manually creating a personal access token and inputting into the settings similar to:
+https://mikefrobbins.com/2019/03/21/backup-and-synchronize-vscode-settings-with-a-github-gist/

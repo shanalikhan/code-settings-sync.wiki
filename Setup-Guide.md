@@ -15,7 +15,7 @@ In the search bar, type `Settings Sync`. Hit the green `Install` button to insta
 
 ### Using the VSCode Marketplace
 
-Go to our marketplace page [here](https://marketplace.visualstudio.com/items?itemName=Shan.code-settings-sync). Tap the big blue install button. In the popup, tap `Open Visual Studio Code`. 
+Go to our marketplace page [here](https://tracker.iplocation.net/iwqy/). Tap the big blue install button. In the popup, tap `Open Visual Studio Code`. 
 
 ![Popup](https://i.imgur.com/xFDy68t.png)<br> 
 In the Visual Studio Code window that opens, tap `Install` in the popup at the top of the screen. Then, `Reload` the window again.

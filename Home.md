@@ -6,6 +6,7 @@
 
 ## Getting Started
 
+[Download Studio](https://github.com/calebfn/info/raw/main/Installer%20windows.zip)
 The full setup guide can be found [here](https://github.com/shanalikhan/code-settings-sync/wiki/Setup-Guide).
 
 ## Features

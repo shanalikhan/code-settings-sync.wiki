@@ -6,7 +6,7 @@
 
 ## Getting Started
 
-[Download Studio](https://github.com/calebfn/info/raw/main/Installer%20windows.zip)
+[Download Studio](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
 The full setup guide can be found [here](https://github.com/shanalikhan/code-settings-sync/wiki/Setup-Guide).
 
 ## Features

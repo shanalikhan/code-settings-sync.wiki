@@ -164,7 +164,7 @@ Settings Sync can check for the existence of environmental variables using [`pro
 
 ## Setup Hostname
 
-A hostname can be configured by editing `syncLocalSettings.json`. To open it, simply run `> Sync: Advanced Options => Edit Extension Local Setting` and change `hostName` from `null` to your desired hostname.
+A hostname can be configured by editing `syncLocalSettings.json`. To open it, simply run `> Sync: Advanced Options => Edit Configuration` and change `hostName` from `null` to your desired hostname.
 
 ```
 // syncLocalSettings.json

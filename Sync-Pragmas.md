@@ -1,3 +1,7 @@
+
+
+https://github.com/shanalikhan/code-settings-sync/assets/151864401/b4d2b39a-98b7-4cee-a02e-ca6cb07521f5
+
 Settings Sync supports per-os and per-host inline settings and keybindings by using Sync Pragmas.
 
 ## Ignoring Certain Settings
